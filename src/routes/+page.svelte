@@ -5,6 +5,7 @@
 
 	function init_player() {
 		console.log(name.toUpperCase())
+		alert(`Hi,  ${name}.  This svelte app has been ported to a React project rather.`)
 	}
 
 
